@@ -1,0 +1,15 @@
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\bin\Debug\net10.0\Taller Algoritmos Modulares.exe
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\bin\Debug\net10.0\Taller Algoritmos Modulares.deps.json
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\bin\Debug\net10.0\Taller Algoritmos Modulares.runtimeconfig.json
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\bin\Debug\net10.0\Taller Algoritmos Modulares.dll
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\bin\Debug\net10.0\Taller Algoritmos Modulares.pdb
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.AssemblyInfoInputs.cache
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.AssemblyInfo.cs
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.csproj.CoreCompileInputs.cache
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.dll
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\refint\Taller Algoritmos Modulares.dll
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.pdb
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.genruntimeconfig.cache
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\ref\Taller Algoritmos Modulares.dll
+C:\Users\Ben\OneDrive\Documentos\Ejemplo\Ejemplo\obj\Debug\net10.0\Taller Algoritmos Modulares.sourcelink.json

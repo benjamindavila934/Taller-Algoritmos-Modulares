@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Taller Algoritmos Modulares/1.0.0": {
+        "runtime": {
+          "Taller Algoritmos Modulares.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Taller Algoritmos Modulares/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
